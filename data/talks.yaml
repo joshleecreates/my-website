@@ -1,6 +1,13 @@
 title: "Recorded Talks"
 description: "Conference talks and presentations on OpenTelemetry, observability, DevOps, and cloud-native technologies."
 videos:
+  - id: "GxGPbrqbJIk"
+    title: "Observability is Broken and Open-Source (will be) the Solution"
+    event: "OSA Con 2026"
+  - id: "ounkluPcNHw"
+    title: "Observability is Broken and Open-Source (will be) the Solution"
+    event: "All Things Open 2026"
+    featured: true
   - id: "058eX3byv6s"
     title: "DevOps is a Foreign Language"
     event: "SCaLE 23x"

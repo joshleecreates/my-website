@@ -6,11 +6,14 @@ params:
   location: "Raleigh, North Carolina"
   eventDate: 2026-10-19T00:00:00Z
   eventURL: "https://2026.allthingsopen.org/"
+  hasVideo: true
 talks:
 - "Observability is Broken and Open-Source (will be) the Solution"
 ---
 
 # Observability is Broken and Open-Source (will be) the Solution
+
+{{< youtube ounkluPcNHw >}}
 
 The Observability industry is built on a fundamental promise: Send all of your telemetry data to your vendor of choice, and they will apply their magic sauce to turn that telemetry into "insights."
 
